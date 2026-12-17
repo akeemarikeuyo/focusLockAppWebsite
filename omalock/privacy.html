@@ -49,8 +49,8 @@
         <p>
           To block apps, omaLOCK needs <b>Usage access</b>, which lets it see which app is open, and <b>Display over
           other apps</b>, which lets it show the lock screen. omaLOCK only checks which app is in front. It never reads
-          your messages, photos, or what you type or see inside other apps. When a blocked app is opened, its name is
-          included in the usage statistics described below; the list of apps you block and your schedule are not.
+          your messages, photos, or what you type or see inside other apps. Which apps you block, which ones you open,
+          and your schedule are never sent off your phone.
         </p>
 
         <h2>What is sent off your phone</h2>
@@ -63,9 +63,9 @@
               <td>Usage statistics</td>
               <td>
                 Google Analytics for Firebase receives events such as opening the app, starting a lock, sharing your
-                score, and blocking an app (with that app's package name, for example com.instagram.android), plus
-                device information and an app instance ID. I use this to see which features are used and where the
-                app fails.
+                score, and blocking an app (only that a block happened, not which app), plus device information and an
+                app instance ID. I use this to see which features are used and where the app fails. Versions before
+                2.0 (Focus Lock App) also sent the blocked app's package name, for example com.instagram.android.
               </td>
             </tr>
             <tr>
